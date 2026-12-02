@@ -1,0 +1,13 @@
+{
+  "name": "Station Navi",
+  "desc": "全国対応のオフライン通勤ナビ。実時刻表ベースで「次に乗るべき電車・ホーム・行き先」を表示。電波がなくても使えます。",
+  "cat": "life",
+  "tags": [
+    "生活・実用",
+    "PWA",
+    "オフライン"
+  ],
+  "url": "https://nmlyz.github.io/station-navi/",
+  "color": "#5b8cff",
+  "icon": "train"
+}
